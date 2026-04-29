@@ -1,0 +1,265 @@
+/* dark-mode.css - Тёмная тема для магазина hand-made товаров */
+body.dark-mode {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+}
+
+/* Навбар */
+body.dark-mode .navbar {
+    background-color: #000000 !important;
+    border-bottom: 1px solid #1f6f43;
+}
+body.dark-mode .navbar-brand,
+body.dark-mode .navbar-nav .nav-link {
+    color: #f0f0f0 !important;
+}
+body.dark-mode .navbar-brand:hover,
+body.dark-mode .navbar-nav .nav-link:hover {
+    color: #62d284 !important;
+}
+
+/* Карточки товаров */
+body.dark-mode .card {
+    background-color: #1a1a1a;
+    border: 1px solid #1f6f43;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.7);
+}
+body.dark-mode .card-title {
+    color: #62d284;
+    font-weight: 600;
+}
+body.dark-mode .card-text {
+    color: #cccccc;
+}
+
+/* Цены */
+body.dark-mode .text-primary {
+    color: #62d284 !important;
+}
+body.dark-mode .text-danger {
+    color: #49b36d !important;
+}
+body.dark-mode .text-muted.text-decoration-line-through {
+    color: #888888 !important;
+}
+
+/* Бейджи */
+body.dark-mode .badge.bg-danger {
+    background-color: #49b36d !important;
+    color: #08110b !important;
+}
+body.dark-mode .badge.bg-warning {
+    background-color: #1f6f43 !important;
+    color: #ffffff !important;
+}
+body.dark-mode .badge.bg-success {
+    background-color: #1e7e34 !important;
+    color: #ffffff !important;
+}
+body.dark-mode .badge.bg-info {
+    background-color: #117a8b !important;
+    color: #ffffff !important;
+}
+
+/* Кнопки */
+body.dark-mode .btn-primary {
+    background-color: #214331 !important;
+    border-color: #1f6f43 !important;
+    color: #ffffff;
+}
+body.dark-mode .btn-primary:hover {
+    background-color: #2c8f58 !important;
+    border-color: #2c8f58 !important;
+}
+body.dark-mode .btn-success {
+    background-color: #49b36d !important;
+    border-color: #49b36d !important;
+    color: #08110b;
+}
+body.dark-mode .btn-success:hover {
+    background-color: #62d284 !important;
+    color: #08110b;
+}
+body.dark-mode .btn-outline-primary {
+    color: #62d284;
+    border-color: #62d284;
+}
+body.dark-mode .btn-outline-primary:hover {
+    background-color: #62d284;
+    color: #08110b;
+}
+body.dark-mode .btn-info {
+    background-color: #0056b3 !important;
+    border-color: #0056b3 !important;
+    color: #ffffff !important;
+}
+body.dark-mode .btn-info:hover {
+    background-color: #003d80 !important;
+    border-color: #003d80 !important;
+}
+
+/* Формы */
+body.dark-mode .form-control {
+    background-color: #222222;
+    border-color: #1f6f43;
+    color: #f0f0f0;
+}
+body.dark-mode .form-control:focus {
+    background-color: #2a2a2a;
+    border-color: #49b36d;
+    box-shadow: 0 0 0 0.2rem rgba(73,179,109,0.25);
+}
+body.dark-mode .form-label {
+    color: #cccccc;
+}
+body.dark-mode .form-text.text-muted {
+    color: #dddddd !important; /* светлый, хорошо видимый */
+}
+body.dark-mode small.form-text {
+    color: #dddddd !important;
+}
+
+/* Алерты */
+body.dark-mode .alert-info {
+    background-color: #122019;
+    border-color: #1f6f43;
+    color: #9de0b3;
+}
+body.dark-mode .alert-success {
+    background-color: #15241a;
+    border-color: #49b36d;
+    color: #9de0b3;
+}
+
+/* Таблицы */
+body.dark-mode .table {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+}
+body.dark-mode .table thead th {
+    background-color: #000000 !important;
+    color: #62d284 !important;
+    border-bottom: 2px solid #1f6f43 !important;
+}
+body.dark-mode .table tbody td {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border-color: #333333 !important;
+}
+body.dark-mode .table tbody tr:hover td {
+    background-color: #2a2a2a !important;
+}
+body.dark-mode .table-bordered {
+    border-color: #333333 !important;
+}
+
+/* Пагинация */
+body.dark-mode nav[role="navigation"] {
+    background-color: transparent !important;
+    border: none !important;
+}
+body.dark-mode nav[role="navigation"] .relative.inline-flex.items-center,
+body.dark-mode .pagination .page-link {
+    background-color: #1a1a1a !important;
+    border-color: #1f6f43 !important;
+    color: #e0e0e0 !important;
+}
+body.dark-mode nav[role="navigation"] a.relative.inline-flex.items-center:hover {
+    background-color: #2a2a2a !important;
+    color: #62d284 !important;
+}
+body.dark-mode nav[role="navigation"] span[aria-current="page"] .relative.inline-flex.items-center,
+body.dark-mode .pagination .page-item.active .page-link {
+    background-color: #1f6f43 !important;
+    border-color: #1f6f43 !important;
+    color: #ffffff !important;
+}
+body.dark-mode nav[role="navigation"] span[aria-disabled="true"] .relative.inline-flex.items-center,
+body.dark-mode .pagination .page-item.disabled .page-link {
+    background-color: #222222 !important;
+    border-color: #333333 !important;
+    color: #888888 !important;
+}
+body.dark-mode nav[role="navigation"] .text-sm.text-gray-700.leading-5 {
+    color: #cccccc !important;
+    background-color: transparent !important;
+}
+body.dark-mode nav[role="navigation"] .text-sm.text-gray-700.leading-5 span.font-medium {
+    color: #62d284 !important;
+}
+
+/* Заголовки */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+    color: #62d284;
+}
+body.dark-mode h1 {
+    border-left-color: #49b36d;
+}
+
+/* Ссылки */
+body.dark-mode a {
+    color: #49b36d;
+}
+body.dark-mode a:hover {
+    color: #62d284;
+}
+
+/* Приглушенный текст (Bootstrap text-muted) */
+body.dark-mode .text-muted {
+    color: rgba(224, 224, 224, 0.78) !important;
+}
+
+/* Хлебные крошки */
+body.dark-mode .breadcrumb-item a {
+    color: #49b36d;
+}
+body.dark-mode .breadcrumb-item.active {
+    color: #aaaaaa;
+}
+
+/* Личный кабинет и карточки */
+body.dark-mode .card-header {
+    background-color: #102017;
+    color: #62d284;
+    border-bottom: 1px solid #1f6f43;
+}
+body.dark-mode .card-body {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+}
+body.dark-mode .card-body p,
+body.dark-mode .card-body strong,
+body.dark-mode .card-body span,
+body.dark-mode .card-body div:not(.alert) {
+    color: #e0e0e0 !important;
+}
+body.dark-mode .card-body a {
+    color: #49b36d !important;
+}
+body.dark-mode .card-body a:hover {
+    color: #62d284 !important;
+}
+
+/* Футер */
+body.dark-mode footer {
+    background-color: #000000;
+    color: #aaaaaa;
+    border-top: 1px solid #1f6f43;
+}
+
+/* Переключатель темы */
+body.dark-mode .theme-switch-label {
+    color: #f0f0f0 !important;
+}
+body.dark-mode .slider {
+    background-color: #444;
+}
+body.dark-mode input:checked + .slider {
+    background-color: #1f6f43;
+}
+

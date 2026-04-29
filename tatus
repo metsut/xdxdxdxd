@@ -1,0 +1,62 @@
+[33mcommit e8b7e3311594a57c78c21e822faafe83854eab9a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/master[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: fkotik <f.kozhevnikov@yandex.ru>
+Date:   Fri Sep 26 19:01:48 2025 +0400
+
+    be
+
+ .editorconfig                                      |   18 [32m+[m
+ .env.example                                       |   52 [32m+[m
+ .gitattributes                                     |   10 [32m+[m
+ .gitignore                                         |   15 [32m+[m
+ .htaccess                                          |    2 [32m+[m
+ .osp/project.ini                                   |    4 [32m+[m
+ .styleci.yml                                       |   14 [32m+[m
+ README.md                                          |   64 [32m+[m
+ app/Console/Kernel.php                             |   32 [32m+[m
+ app/Exceptions/Handler.php                         |   41 [32m+[m
+ app/Http/Controllers/Controller.php                |   13 [32m+[m
+ app/Http/Kernel.php                                |   67 [32m+[m
+ app/Http/Middleware/Authenticate.php               |   21 [32m+[m
+ app/Http/Middleware/EncryptCookies.php             |   17 [32m+[m
+ .../PreventRequestsDuringMaintenance.php           |   17 [32m+[m
+ app/Http/Middleware/RedirectIfAuthenticated.php    |   32 [32m+[m
+ app/Http/Middleware/TrimStrings.php                |   19 [32m+[m
+ app/Http/Middleware/TrustHosts.php                 |   20 [32m+[m
+ app/Http/Middleware/TrustProxies.php               |   28 [32m+[m
+ app/Http/Middleware/VerifyCsrfToken.php            |   17 [32m+[m
+ app/Models/User.php                                |   44 [32m+[m
+ app/Providers/AppServiceProvider.php               |   28 [32m+[m
+ app/Providers/AuthServiceProvider.php              |   30 [32m+[m
+ app/Providers/BroadcastServiceProvider.php         |   21 [32m+[m
+ app/Providers/EventServiceProvider.php             |   32 [32m+[m
+ app/Providers/RouteServiceProvider.php             |   63 [32m+[m
+ artisan                                            |   53 [32m+[m
+ bootstrap/app.php                                  |   55 [32m+[m
+ bootstrap/cache/.gitignore                         |    2 [32m+[m
+ composer.json                                      |   62 [32m+[m
+ composer.lock                                      | 7835 [32m++++++++++++++++++++[m
+ config/app.php                                     |  235 [32m+[m
+ config/auth.php                                    |  111 [32m+[m
+ config/broadcasting.php                            |   64 [32m+[m
+ config/cache.php                                   |  110 [32m+[m
+ config/cors.php                                    |   34 [32m+[m
+ config/database.php                                |  147 [32m+[m
+ config/filesystems.php                             |   73 [32m+[m
+ config/hashing.php                                 |   52 [32m+[m
+ config/logging.php                                 |  118 [32m+[m
+ config/mail.php                                    |  118 [32m+[m
+ config/queue.php                                   |   93 [32m+[m
+ config/sanctum.php                                 |   65 [32m+[m
+ config/services.php                                |   33 [32m+[m
+ config/session.php                                 |  201 [32m+[m
+ config/view.php                                    |   36 [32m+[m
+ database/.gitignore                                |    1 [32m+[m
+ database/factories/UserFactory.php                 |   39 [32m+[m
+ .../2014_10_12_000000_create_users_table.php       |   36 [32m+[m
+ ...4_10_12_100000_create_password_resets_table.php |   32 [32m+[m
+ .../2019_08_19_000000_create_failed_jobs_table.php |   36 [32m+[m
+ ..._000001_create_personal_access_tokens_table.php |   36 [32m+[m
+ database/seeders/DatabaseSeeder.php                |   18 [32m+[m
+ package.json                                       |   18 [32m+[m
+ phpunit.xml                                        |   31 [32m+[m
+ public/.htacc

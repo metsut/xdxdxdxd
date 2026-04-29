@@ -1,0 +1,317 @@
+/* custom.css - Базовые стили (проект использует тёмную тему по умолчанию) */
+body {
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Навбар */
+.navbar {
+    background-color: #1a1a1a !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.navbar-brand, .navbar-nav .nav-link {
+    color: #ffffff !important;
+    transition: color 0.2s;
+}
+.navbar-nav .nav-link:hover {
+    color: #62d284 !important;
+}
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Админка навбар */
+.bg-dark.navbar {
+    background-color: #0a0a0a !important;
+}
+
+/* Кнопки */
+.btn-primary {
+    background-color: #1f6f43;
+    border-color: #1f6f43;
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+.btn-primary:hover {
+    background-color: #2c8f58;
+    border-color: #2c8f58;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(31,111,67,0.35);
+}
+.btn-success {
+    background-color: #49b36d;
+    border-color: #49b36d;
+    color: #08110b;
+}
+.btn-success:hover {
+    background-color: #62d284;
+    border-color: #62d284;
+    color: #08110b;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(73,179,109,0.35);
+}
+.btn-danger {
+    background-color: #dc3545;
+}
+.btn-outline-primary {
+    color: #49b36d;
+    border-color: #49b36d;
+}
+.btn-outline-primary:hover {
+    background-color: #1f6f43;
+    color: #fff;
+}
+
+/* Карточки товаров */
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    background: #1a1a1a;
+    overflow: hidden;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(31,111,67,0.18);
+}
+.card-img-top {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    max-height: 200px;
+    object-fit: cover;
+}
+.card-title {
+    color: #62d284;
+    font-weight: 600;
+}
+.card-footer {
+    background: transparent;
+    border-top: 1px solid #eee;
+}
+
+/* Цены */
+.text-primary {
+    color: #62d284 !important;
+    font-weight: bold;
+}
+.text-danger {
+    color: #49b36d !important;
+}
+.text-muted.text-decoration-line-through {
+    color: #999 !important;
+}
+
+/* Бейджи */
+.badge.bg-danger {
+    background-color: #49b36d !important;
+    color: #08110b !important;
+    font-weight: 600;
+}
+.badge.bg-warning {
+    background-color: #1f6f43 !important;
+    color: white !important;
+}
+.badge.bg-success {
+    background-color: #28a745 !important;
+}
+.badge.bg-secondary {
+    background-color: #6c757d !important;
+}
+
+/* Формы */
+.form-control:focus {
+    border-color: #2c8f58;
+    box-shadow: 0 0 0 0.2rem rgba(44,143,88,0.25);
+}
+.form-label {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Алерты */
+.alert-info {
+    background-color: #d9f0e1;
+    border-color: #1f6f43;
+    color: #14502f;
+}
+.alert-success {
+    background-color: #dff7e7;
+    border-color: #49b36d;
+    color: #14502f;
+}
+
+/* Пагинация - без стрелок */
+.pagination {
+    --bs-pagination-font-size: 0.7rem !important;
+}
+.pagination .page-link {
+    font-size: 0.7rem !important;
+    padding: 0.15rem 0.3rem !important;
+    line-height: 1 !important;
+}
+.pagination .page-link svg,
+.pagination .page-link i,
+.pagination .page-link::before,
+.pagination .page-link::after {
+    display: none !important;
+    content: none !important;
+}
+.pagination .page-link {
+    color: #1f6f43;
+    border-color: #dee2e6;
+}
+.pagination .page-item.active .page-link {
+    background-color: #1f6f43;
+    border-color: #1f6f43;
+    color: white;
+}
+.pagination .page-link:hover {
+    background-color: #e3f5e8;
+    color: #1f6f43;
+}
+
+/* Заголовки */
+h1, h2, h3, h4, h5, h6 {
+    color: #62d284;
+    font-weight: 600;
+}
+h1 {
+    border-left: 5px solid #49b36d;
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+/* Вторичный текст */
+.text-muted {
+    color: rgba(224, 224, 224, 0.75) !important;
+}
+
+/* Таблицы админки */
+.table thead th {
+    background-color: #1f6f43;
+    color: white;
+    border-bottom: none;
+}
+.table tbody tr:hover {
+    background-color: #e8f7ed;
+}
+
+/* Ссылки */
+a {
+    color: #49b36d;
+    transition: color 0.2s;
+}
+a:hover {
+    color: #62d284;
+}
+
+/* Футер */
+footer {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* Хлебные крошки */
+.breadcrumb {
+    background-color: transparent;
+    padding: 0.5rem 0;
+}
+.breadcrumb-item a {
+    color: #49b36d;
+}
+.breadcrumb-item.active {
+    color: #6c757d;
+}
+
+/* Детальная страница товара */
+.product-detail-card {
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.product-detail-image {
+    border-radius: 20px;
+}
+
+/* Крупные кнопки */
+.btn-lg {
+    border-radius: 50px;
+    padding: 12px 40px;
+    font-size: 1.2rem;
+}
+
+/* Отступы контейнера */
+.container {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* Личный кабинет */
+.card-header {
+    background-color: #e7f5eb;
+    color: #1f6f43;
+    font-weight: 600;
+    border-bottom: 1px solid #b8e2c5;
+}
+
+/* Переключатель темы в светлой теме */
+.theme-switch-wrapper {
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+}
+.theme-switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+}
+.theme-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 24px;
+}
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+input:checked + .slider {
+    background-color: #1f6f43;
+}
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+.theme-switch-label {
+    margin-left: 8px;
+    color: #ffffff !important;  /* белый текст на тёмном фоне навбара */
+    font-size: 0.9rem;
+}
+
+
+/* Убираем возможные границы у контейнера пагинации */
+.mt-4 > nav {
+    border: none !important;
+    background: transparent !important;
+}
